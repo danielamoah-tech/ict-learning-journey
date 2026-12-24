@@ -7,3 +7,15 @@ I am learning:
 4. Database Development
 
 My goal is to build real-world applications.
+
+MY PROGRESS
+
+- Installed Git successfully.
+- Created my GitHub account.
+- Connected GitHub to VS Code.
+- Created my first repository.
+- Successfully made my first commit.
+- Uploaded my first file to GitHub.
+
+NEXT TARGET:
+Build real-world software applications.
