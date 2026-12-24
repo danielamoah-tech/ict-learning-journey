@@ -19,3 +19,8 @@ MY PROGRESS
 
 NEXT TARGET:
 Build real-world software applications.
+
+GIT BRANCH PRACTICE 
+
+I have successfully created my first Git Branch.
+Branch name: feature/practice
